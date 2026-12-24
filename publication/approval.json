@@ -1,7 +1,7 @@
 {
   "schema": "personae.public-approval/0.1",
-  "catalog_sha256": "9ac98bb2fdb9c91b191d1a897b610d38a2629c1739ff9b6d0be7db482e0c4766",
+  "catalog_sha256": "847c122fc2300a4d4b8046991e29f4fcf172dfa415209ec77f721c95ee0c1bae",
   "approved_by": "Richard Lee",
   "approved_on": "2026-12-24",
-  "scope": "First public edition: 82 reviewed profiles, excluding unapproved reference media, musical casting proposals, and withheld identities."
+  "scope": "First public edition: 82 reviewed profiles, plus three explicitly approved provisional dragon concept illustrations shared by Nubble, Fangore and Taloneth. Other unapproved media, musical casting proposals, and withheld identities remain excluded."
 }

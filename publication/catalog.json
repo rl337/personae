@@ -1916,7 +1916,32 @@
           "url": "https://github.com/rl337/waxworks/blob/main/docs/personas.md"
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "assets/dragons/personae-dragon-first-concept-study.webp",
+          "alt": "Concept study (design not final): Nubble, Fangore and Taloneth in their human and dragon forms, arranged as paired character studies.",
+          "sha256": "0fa9c41c920ae9fb656d1187b0033d9da9bef8bc4c58b976581921379b34ac92",
+          "attribution": "Personae · AI-assisted original concept art",
+          "rights": "Approved for public display as concept art; appearance provisional."
+        },
+        {
+          "kind": "image",
+          "path": "assets/dragons/personae-dragons-after-hours-tech-rehearsal.webp",
+          "alt": "Concept study (design not final): the three dragons at a technical rehearsal in both human and dragon forms.",
+          "sha256": "91ca9733662657276cf8cb5dfdc2f7670fe6ad220996d9bbcffec584c8fee6d3",
+          "attribution": "Personae · AI-assisted original concept art",
+          "rights": "Approved for public display as concept art; appearance provisional."
+        },
+        {
+          "kind": "image",
+          "path": "assets/dragons/personae-dragon-expression-study.webp",
+          "alt": "Concept study (design not final): a nine-panel expression sheet for Nubble, Fangore and Taloneth.",
+          "sha256": "5b56294b32d553fbb09f354f4899d9f3787e4c38f90d43ca0b0a2354da38bb33",
+          "attribution": "Personae · AI-assisted original concept art",
+          "rights": "Approved for public display as concept art; appearance provisional."
+        }
+      ],
       "musical_casting": null,
       "review": "approved"
     },
@@ -1960,7 +1985,32 @@
           "url": "https://github.com/rl337/mechaharness/blob/main/tests/fixtures/models/personas.json"
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "assets/dragons/personae-dragon-first-concept-study.webp",
+          "alt": "Concept study (design not final): Nubble, Fangore and Taloneth in their human and dragon forms, arranged as paired character studies.",
+          "sha256": "0fa9c41c920ae9fb656d1187b0033d9da9bef8bc4c58b976581921379b34ac92",
+          "attribution": "Personae · AI-assisted original concept art",
+          "rights": "Approved for public display as concept art; appearance provisional."
+        },
+        {
+          "kind": "image",
+          "path": "assets/dragons/personae-dragons-after-hours-tech-rehearsal.webp",
+          "alt": "Concept study (design not final): the three dragons at a technical rehearsal in both human and dragon forms.",
+          "sha256": "91ca9733662657276cf8cb5dfdc2f7670fe6ad220996d9bbcffec584c8fee6d3",
+          "attribution": "Personae · AI-assisted original concept art",
+          "rights": "Approved for public display as concept art; appearance provisional."
+        },
+        {
+          "kind": "image",
+          "path": "assets/dragons/personae-dragon-expression-study.webp",
+          "alt": "Concept study (design not final): a nine-panel expression sheet for Nubble, Fangore and Taloneth.",
+          "sha256": "5b56294b32d553fbb09f354f4899d9f3787e4c38f90d43ca0b0a2354da38bb33",
+          "attribution": "Personae · AI-assisted original concept art",
+          "rights": "Approved for public display as concept art; appearance provisional."
+        }
+      ],
       "musical_casting": null,
       "review": "approved"
     },
@@ -2031,7 +2081,32 @@
           "url": "https://github.com/rl337/mechaharness/blob/main/tests/fixtures/models/personas.json"
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "assets/dragons/personae-dragon-first-concept-study.webp",
+          "alt": "Concept study (design not final): Nubble, Fangore and Taloneth in their human and dragon forms, arranged as paired character studies.",
+          "sha256": "0fa9c41c920ae9fb656d1187b0033d9da9bef8bc4c58b976581921379b34ac92",
+          "attribution": "Personae · AI-assisted original concept art",
+          "rights": "Approved for public display as concept art; appearance provisional."
+        },
+        {
+          "kind": "image",
+          "path": "assets/dragons/personae-dragons-after-hours-tech-rehearsal.webp",
+          "alt": "Concept study (design not final): the three dragons at a technical rehearsal in both human and dragon forms.",
+          "sha256": "91ca9733662657276cf8cb5dfdc2f7670fe6ad220996d9bbcffec584c8fee6d3",
+          "attribution": "Personae · AI-assisted original concept art",
+          "rights": "Approved for public display as concept art; appearance provisional."
+        },
+        {
+          "kind": "image",
+          "path": "assets/dragons/personae-dragon-expression-study.webp",
+          "alt": "Concept study (design not final): a nine-panel expression sheet for Nubble, Fangore and Taloneth.",
+          "sha256": "5b56294b32d553fbb09f354f4899d9f3787e4c38f90d43ca0b0a2354da38bb33",
+          "attribution": "Personae · AI-assisted original concept art",
+          "rights": "Approved for public display as concept art; appearance provisional."
+        }
+      ],
       "musical_casting": null,
       "review": "approved"
     },
