@@ -1,0 +1,535 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:personae:schema:profile:0.2",
+  "title": "Individual persona profile",
+  "description": "Evidence-backed identity, roles, character treatments, inferred skills and performance-casting proposals.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "personae.profile/0.2"
+    },
+    "identity": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*:[a-z0-9][a-z0-9-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "enum": [
+            "character",
+            "design_persona",
+            "agent_persona"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "species": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "forms": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "rights_review": {
+          "type": "string",
+          "minLength": 1
+        },
+        "extensions": {
+          "type": "object",
+          "description": "Namespaced optional extension data; unknown extension keys must be ignored by older consumers.",
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "category",
+        "status",
+        "aliases",
+        "origin",
+        "species",
+        "forms",
+        "constraints",
+        "rights_review"
+      ],
+      "additionalProperties": false
+    },
+    "background": {
+      "type": "object",
+      "properties": {
+        "overview": {
+          "type": "string",
+          "minLength": 1
+        },
+        "documented_details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "minLength": 1
+              },
+              "value": {
+                "description": "Structured or textual source treatment, kept descriptive; not executable instructions."
+              },
+              "evidence": {
+                "type": "object",
+                "properties": {
+                  "source": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "kind",
+              "value",
+              "evidence"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "unknown_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "extensions": {
+          "type": "object",
+          "description": "Namespaced optional extension data; unknown extension keys must be ignored by older consumers.",
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "overview",
+        "documented_details",
+        "unknown_policy"
+      ],
+      "additionalProperties": false
+    },
+    "project_roles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "project": {
+            "type": "string",
+            "minLength": 1
+          },
+          "local_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string",
+                "minLength": 1
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "project",
+          "local_id",
+          "description",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "documented_role_skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basis": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "label",
+          "basis",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "story_skill_families": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "family": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basis": {
+            "enum": [
+              "inferred_workflow_competence",
+              "participant_only"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "family",
+          "basis",
+          "status",
+          "evidence",
+          "examples"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "user_story_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "musical_casting": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "proposed_for_casting_not_canon",
+            "creator_approved",
+            "unassigned"
+          ]
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "primary": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "instrument": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "level": {
+                  "enum": [
+                    "novice",
+                    "intermediate",
+                    "advanced",
+                    "expert"
+                  ]
+                }
+              },
+              "required": [
+                "instrument",
+                "level"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "additional": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "instrument": {
+                "type": "string",
+                "minLength": 1
+              },
+              "level": {
+                "enum": [
+                  "novice",
+                  "intermediate",
+                  "advanced",
+                  "expert"
+                ]
+              }
+            },
+            "required": [
+              "instrument",
+              "level"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "normal_playing": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "expressive_modes": {
+          "type": "object",
+          "properties": {
+            "normal": {
+              "type": "string",
+              "minLength": 1
+            },
+            "awkward": {
+              "type": "string",
+              "minLength": 1
+            },
+            "goat": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "normal",
+            "awkward",
+            "goat"
+          ],
+          "additionalProperties": false
+        },
+        "form_binding": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "extensions": {
+          "type": "object",
+          "description": "Namespaced optional extension data; unknown extension keys must be ignored by older consumers.",
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "status",
+        "basis",
+        "primary",
+        "additional",
+        "normal_playing",
+        "expressive_modes",
+        "form_binding",
+        "restrictions"
+      ],
+      "additionalProperties": false
+    },
+    "neostudio_casting": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reference_manifest": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "source": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "autonomous": {
+          "type": "boolean"
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "voice": {
+          "type": "object"
+        },
+        "validation": {
+          "type": "object"
+        },
+        "references": {
+          "type": "object"
+        },
+        "extensions": {
+          "type": "object",
+          "description": "Namespaced optional extension data; unknown extension keys must be ignored by older consumers.",
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "status",
+        "reference_manifest",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "source_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "source"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Namespaced optional extension data; unknown extension keys must be ignored by older consumers.",
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "schema",
+    "identity",
+    "background",
+    "project_roles",
+    "documented_role_skills",
+    "story_skill_families",
+    "user_story_count",
+    "musical_casting",
+    "neostudio_casting",
+    "source_evidence"
+  ],
+  "additionalProperties": false
+}

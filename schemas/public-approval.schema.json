@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:personae:schema:public-approval:0.1",
+  "title": "Public release approval",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "personae.public-approval/0.1"
+    },
+    "catalog_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "approved_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approved_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Namespaced optional extension data; unknown extension keys must be ignored by older consumers.",
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "schema",
+    "catalog_sha256",
+    "approved_by",
+    "approved_on",
+    "scope"
+  ],
+  "additionalProperties": false
+}

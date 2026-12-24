@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:personae:schema:story-evidence:0.1",
+  "title": "Story evidence pack",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "personae.story-evidence/0.1"
+    },
+    "project": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "project": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_blob_sha": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "human_goal": {
+            "type": "string",
+            "minLength": 1
+          },
+          "participants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9-]*:[a-z0-9][a-z0-9-]*$"
+                },
+                "participation": {
+                  "enum": [
+                    "primary",
+                    "named_participant",
+                    "named_contributor"
+                  ]
+                },
+                "local_role": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "id",
+                "participation",
+                "local_role"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "kind": {
+            "enum": [
+              "user_story",
+              "story_fixture"
+            ]
+          },
+          "skill_family": {
+            "type": "string",
+            "minLength": 1
+          },
+          "extensions": {
+            "type": "object",
+            "description": "Namespaced optional extension data; unknown extension keys must be ignored by older consumers.",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "id",
+          "project",
+          "source_path",
+          "source_blob_sha",
+          "source_url",
+          "title",
+          "human_goal",
+          "participants",
+          "kind",
+          "skill_family"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Namespaced optional extension data; unknown extension keys must be ignored by older consumers.",
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "schema",
+    "project",
+    "records"
+  ],
+  "additionalProperties": false
+}

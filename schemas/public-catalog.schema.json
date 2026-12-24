@@ -1,0 +1,291 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:personae:schema:public-catalog:0.1",
+  "title": "Public catalogue",
+  "description": "Explicit reviewed public projection, distinct from private identity source material.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "personae.public-catalog/0.1"
+    },
+    "edition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*:[a-z0-9][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "enum": [
+              "character",
+              "design_persona",
+              "agent_persona"
+            ]
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "details": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "value": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "label",
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "projects": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "role": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_visibility": {
+                  "enum": [
+                    "public",
+                    "private"
+                  ]
+                }
+              },
+              "required": [
+                "name",
+                "role",
+                "source_visibility"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "public_sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              },
+              "required": [
+                "label",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "media": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "image",
+                    "audio",
+                    "video"
+                  ]
+                },
+                "path": {
+                  "type": "string",
+                  "pattern": "^assets/[a-zA-Z0-9][a-zA-Z0-9._/-]+$"
+                },
+                "alt": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "attribution": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "rights": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "kind",
+                "path",
+                "alt",
+                "sha256",
+                "attribution",
+                "rights"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "musical_casting": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "const": "creator_approved"
+                  },
+                  "primary": {
+                    "type": "object",
+                    "properties": {
+                      "instrument": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "level": {
+                        "enum": [
+                          "novice",
+                          "intermediate",
+                          "advanced",
+                          "expert"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "instrument",
+                      "level"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "additional": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "instrument": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "level": {
+                          "enum": [
+                            "novice",
+                            "intermediate",
+                            "advanced",
+                            "expert"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "instrument",
+                        "level"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "normal_playing": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "status",
+                  "primary",
+                  "additional",
+                  "normal_playing"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "review": {
+            "enum": [
+              "draft_pending_public_approval",
+              "approved"
+            ]
+          },
+          "extensions": {
+            "type": "object",
+            "description": "Namespaced optional extension data; unknown extension keys must be ignored by older consumers.",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "category",
+          "summary",
+          "details",
+          "projects",
+          "skills",
+          "public_sources",
+          "media",
+          "musical_casting",
+          "review"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "publication_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "draft_pending_public_approval",
+        "approved"
+      ]
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Namespaced optional extension data; unknown extension keys must be ignored by older consumers.",
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "schema",
+    "edition",
+    "title",
+    "profiles",
+    "publication_note",
+    "status"
+  ],
+  "additionalProperties": false
+}

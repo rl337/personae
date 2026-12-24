@@ -1,0 +1,2902 @@
+{
+  "schema": "personae.public-catalog/0.1",
+  "edition": "2026-12-24-initial",
+  "title": "Personae",
+  "profiles": [
+    {
+      "id": "agent:alex",
+      "name": "Alex",
+      "category": "agent_persona",
+      "summary": "Analytical assessment specialist",
+      "details": [
+        {
+          "label": "Lifecycle",
+          "value": "Individually treated proposed persona; runtime use not established."
+        }
+      ],
+      "projects": [
+        {
+          "name": "agenticness",
+          "role": "Analytical assessment specialist",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Analytical assessment",
+        "Pattern and gap detection"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "agent:dana",
+      "name": "Dana",
+      "category": "agent_persona",
+      "summary": "User-focused documentation specialist",
+      "details": [
+        {
+          "label": "Lifecycle",
+          "value": "Individually treated proposed persona; runtime use not established."
+        }
+      ],
+      "projects": [
+        {
+          "name": "agenticness",
+          "role": "User-focused documentation specialist",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Technical documentation",
+        "Audience-oriented explanation"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "agent:dev",
+      "name": "Dev",
+      "category": "agent_persona",
+      "summary": "Reliability and observability specialist",
+      "details": [
+        {
+          "label": "Lifecycle",
+          "value": "Individually treated proposed persona; runtime use not established."
+        }
+      ],
+      "projects": [
+        {
+          "name": "agenticness",
+          "role": "Reliability and observability specialist",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Infrastructure operations",
+        "Automation and observability"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "agent:enid",
+      "name": "Enid",
+      "category": "agent_persona",
+      "summary": "Project manager, release planner",
+      "details": [],
+      "projects": [
+        {
+          "name": "agenticness",
+          "role": "Project manager, release planner",
+          "source_visibility": "private"
+        },
+        {
+          "name": "waxworks",
+          "role": "Development planner and release coordinator",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Project and release planning",
+        "Dependency, scope, risk and verification management",
+        "Cross-team coordination"
+      ],
+      "public_sources": [
+        {
+          "label": "waxworks · docs/personas.md",
+          "url": "https://github.com/rl337/waxworks/blob/main/docs/personas.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "agent:iris",
+      "name": "Iris",
+      "category": "agent_persona",
+      "summary": "Systems-oriented integration specialist",
+      "details": [
+        {
+          "label": "Lifecycle",
+          "value": "Individually treated proposed persona; runtime use not established."
+        }
+      ],
+      "projects": [
+        {
+          "name": "agenticness",
+          "role": "Systems-oriented integration specialist",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Integration diagnosis",
+        "Systems thinking and interface coordination"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "agent:manish",
+      "name": "Manish",
+      "category": "agent_persona",
+      "summary": "Technical architect",
+      "details": [],
+      "projects": [
+        {
+          "name": "agenticness",
+          "role": "Technical architect",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "System and interface design",
+        "Feasibility and trade-off analysis",
+        "Task decomposition and technical-debt management",
+        "Cross-project architecture"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "agent:quinn",
+      "name": "Quinn",
+      "category": "agent_persona",
+      "summary": "Verification-focused QA specialist",
+      "details": [
+        {
+          "label": "Lifecycle",
+          "value": "Individually treated proposed persona; runtime use not established."
+        }
+      ],
+      "projects": [
+        {
+          "name": "agenticness",
+          "role": "Verification-focused QA specialist",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Edge-case analysis",
+        "Verification and quality assurance"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "bleachers:gina",
+      "name": "Gina",
+      "category": "character",
+      "summary": "Austin teen; thoughtful reactive counterpart to Jen.",
+      "details": [
+        {
+          "label": "age",
+          "value": "Approximately 14–15"
+        },
+        {
+          "label": "current location",
+          "value": "Austin, Texas"
+        },
+        {
+          "label": "occupation",
+          "value": "Early-high-school student"
+        },
+        {
+          "label": "education",
+          "value": "Early high school; specific school/year not established."
+        },
+        {
+          "label": "relationships",
+          "value": "Friends with Jen; usually reacts and supplies practical observations."
+        },
+        {
+          "label": "personality",
+          "value": "Dry, economical and situationally thoughtful; not an automatic encyclopedia."
+        }
+      ],
+      "projects": [
+        {
+          "name": "neostudio",
+          "role": "Austin teen; thoughtful reactive counterpart to Jen.",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Responsive conversation",
+        "Practical reasoning and comparative observation",
+        "Expressive peer dialogue"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "bleachers:jen",
+      "name": "Jen",
+      "category": "character",
+      "summary": "Austin teen; curious instigator in Bleachers Complain.",
+      "details": [
+        {
+          "label": "age",
+          "value": "Approximately 14–15"
+        },
+        {
+          "label": "current location",
+          "value": "Austin, Texas"
+        },
+        {
+          "label": "occupation",
+          "value": "Early-high-school student"
+        },
+        {
+          "label": "education",
+          "value": "Early high school; specific school/year not established."
+        },
+        {
+          "label": "relationships",
+          "value": "Friends with Gina; usually instigates their conversational riffing."
+        },
+        {
+          "label": "personality",
+          "value": "Quick associations, confident guesses, cheeky charm; not consistently wrong or unintelligent."
+        }
+      ],
+      "projects": [
+        {
+          "name": "neostudio",
+          "role": "Austin teen; curious instigator in Bleachers Complain.",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Peer conversation initiation",
+        "Associative questioning and exploration",
+        "Expressive comedic timing"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "boulderroll:griff",
+      "name": "Griff the Goblin",
+      "category": "character",
+      "summary": "Gruff older rolling coach; established mentor and recurring dialogue speaker.",
+      "details": [],
+      "projects": [
+        {
+          "name": "boulderroll",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Coaching and instruction",
+        "Course interpretation and practical sporting feedback"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "corbycarby:carby",
+      "name": "Carby",
+      "category": "character",
+      "summary": "Grey playable rolling robot",
+      "details": [],
+      "projects": [
+        {
+          "name": "CorbyCarby",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Rolling locomotion and jumping",
+        "Coordinated character switching"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "corbycarby:corby",
+      "name": "Corby",
+      "category": "character",
+      "summary": "Blue playable rolling robot",
+      "details": [],
+      "projects": [
+        {
+          "name": "CorbyCarby",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Rolling locomotion and jumping",
+        "Coordinated character switching"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:alva",
+      "name": "Alva",
+      "category": "character",
+      "summary": "Anitra’s handmaiden.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: mid-twenties; Height: ~160 cm; relative: slightly shorter than Anitra; taller than Kaja; Build deviation: soft-shouldered practical strength — arms used to lifting basins; Hair / eyes: mouse-brown pinned bun; hazel eyes; Face deviation: round cheeks; small mole under right eye (`lock:`); kind mouth that thins when worried; Distinguishing marks: steam-pinked knuckles from hot water work"
+        },
+        {
+          "label": "Personality",
+          "value": "Attentive care — notices Anitra’s long baths; Quiet competence — moves without ceremony; Protective discretion — hears romance daydreams and does not gossip"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Knocks twice softly before entering; Quirk: tugs apron corner when about to deliver awkward news"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Household assistance and personal service"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:andrik-flintved",
+      "name": "Andrik Flintved",
+      "category": "character",
+      "summary": "Chaos-temple guard cleared by Throm’s prayer; warren guide; later departs toward Lys vows.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: early thirties; Height: ~176 cm; relative: near Rovin; small beside Throm; Build deviation: lean hard guard — sunken cheeks when tainted, fills slightly when cleared; Hair / eyes: dark cropped; eyes cool-tinted while tainted, warmer brown when cleared; Face deviation: ashen vein-like marks at temples/neck while chaos-attired (`lock:`); uneven stubble; thin white line across lower lip; Distinguishing marks: old brand-scar faint at wrist (covered by guard cuff)"
+        },
+        {
+          "label": "Personality",
+          "value": "Panic under shifting doors — then shame; Penitent courage — enters center passage as debt; Quiet gratitude to Throm; Fear of relapse into chaos pull"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Rubs temple marks (or where they were) when stressed; Quirk: counts doorframes under his breath before entering"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Warren navigation",
+        "Guard duty and practical guidance"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:anitra",
+      "name": "Lady Anitra Valtorn",
+      "category": "character",
+      "summary": "Sir Valtorn’s daughter; Gronbeck noble; Kaja’s assassination target; distant cousin to Kaja.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: late teens; Height: ~165 cm; relative: taller than Kaja; shorter than Rovin; child-height vs Throm; Build deviation: riding-strong legs, narrow shoulders — capable laborer, not porcelain doll; Hair / eyes: mid-length auburn with simple braid crown; green eyes; Face deviation: faint freckle bridge; one slightly pointed canine (`lock:`); left dimple deeper when angry than when smiling; Distinguishing marks: rope-burn callus on right palm from reins/buckets"
+        },
+        {
+          "label": "Personality",
+          "value": "Soft defiance toward Father — chin up, voice steady; Romantic imagination — archery daydreams behind closed eyes; Brave in crisis — hauls buckets while keep burns; Estranged guilt after Kaja — cannot meet eyes"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Twists a braid end when lying or softening news; Quirk: stands with weight in stirrup-stance even on flat stone"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Courtly social interaction",
+        "Noble household familiarity"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:branek",
+      "name": "Branek",
+      "category": "character",
+      "summary": "Village boy at Jomar’s shell game; backs fairness / Fren’s all-shells test.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: about 8–9; Height: ~130 cm; relative: larger than Fren enough for Jomar to treat as mark; Build deviation: solid farm-kid — bigger hands; Hair / eyes: dark crop; serious brown eyes; Face deviation: square chin for a child; small scar on chin (`lock:`); Distinguishing marks: dirt under nails"
+        },
+        {
+          "label": "Personality",
+          "value": "Fairness stance — arms crossed serious; Backs Fren’s test; Not a clown"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Crosses arms when judging; Quirk: nods once, hard, when deciding someone’s right"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Peer mediation and fairness awareness"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:bryggar",
+      "name": "Bryggar",
+      "category": "character",
+      "summary": "Mercenary captain; Rovin’s former conqueror and tourney final opponent.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: early forties; Height: ~182 cm; relative: taller/heavier than Rovin; Build deviation: thick mercenary barrel — power over elegance; Hair / eyes: cropped iron-grey; cold assessing eyes; Face deviation: flattened boxer’s nose; scar through left eyebrow (`lock:`); Distinguishing marks: knuckle scars"
+        },
+        {
+          "label": "Personality",
+          "value": "Pressure in the bout — bowls Rovin over; Professional respect after; Rematch handshake without malice"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Rolls neck before engaging; Quirk: taps opponent’s blade twice in salute before real intent"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Tournament combat and mercenary leadership"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:ernest",
+      "name": "Ernest",
+      "category": "character",
+      "summary": "Keep steward-leaning staff; reports and overnight logistics.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: forties; Height: ~170 cm; relative: ordinary staff height vs knights; Build deviation: soft clerk middle; precise hands; Hair / eyes: neat brown; tired efficient eyes; Face deviation: ink smudge habit on right temple (`lock:`); tidy mustache slightly uneven; Distinguishing marks: key-ring callus on finger"
+        },
+        {
+          "label": "Personality",
+          "value": "Reporting clarity; Doorway logistics calm; Mild panic only in eyes during siege"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Jingles keys once before entering a room; Quirk: repeats the last number in any count aloud"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Household stewardship",
+        "Reporting and logistics"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:eyryl",
+      "name": "Eyryl",
+      "category": "character",
+      "summary": "Homunculus from Kaja’s soul shard; winged assassin-beast; siege power; drained into brass key.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: apparent late teens (created); Height: ~155 cm base; larger when empowered; relative: Kaja-scale with wing span exceeding Throm’s reach when open; Build deviation: ~80% Kaja face on creature body — wings, horns, clawed hands; empowered muscle split/reform; Hair / eyes: bun silhouette like Kaja; fiery red eyes (graphite intensity); Face deviation: uncanny offset — smile a half-beat late (`lock:`); horn bases break hairline symmetry; olive skin tone; Distinguishing marks: wing membrane tears that heal wrong"
+        },
+        {
+          "label": "Personality",
+          "value": "Uncanny Kaja-voice — same and not-same; Predatory delight in fear; Rage when opposed by magicians/Fren; Collapse into fragment when drained"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Head tilts birdlike before a strike; Quirk: mirrors Kaja’s double-touch dirk habit with empty claws"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Nonhuman movement and plot-specific supernatural abilities"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:frenjar-oddpil",
+      "name": "Frenjar Oddpil",
+      "category": "character",
+      "summary": "Son of the Oddpil family; Hammers field-ball player; friend of Mikkel, Sondre and Kalle; bearer of Lady Myrja’s key; later recruit to Vanlimar’s Magic Academy.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: about 6–7; Height: ~122 cm; relative: shortest of the Hammers trio; comes to Rovin’s mid-thigh; Throm’s knee; Build deviation: wiry-lanky with elbows/knees that look a size too big — exaggerated stick-figure silhouette, never plump; Hair / eyes: sandy-brown messy overdue hair; almond brown eyes; Face deviation: freckle cluster denser under left eye; slightly crooked front tooth (`lock:`); ears a touch large; Distinguishing marks: perpetual dirt on cheeks and knuckles"
+        },
+        {
+          "label": "Personality",
+          "value": "Energetic competitiveness — always half-ready to sprint; Stubborn certainty — when he “knows,” he points and will not back down; Mischievous curiosity — leads friends underground against sense; Protective when he smells a trap; anxious when forced to answer as himself, not Father’s script"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Rocks on the balls of his feet before a run; Wipes his nose with the back of a wrist, smearing dirt; Quirk: blurts answers before adults finish the question"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Field-ball play",
+        "Curiosity and magical-artifact discovery"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:frenjar-oddpil-elder",
+      "name": "Frenjar Oddpil the Elder",
+      "category": "character",
+      "summary": "Fren’s father; hereditary fletcher; academy-consent decision-maker.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: late thirties; Height: ~176 cm; relative: typical adult; taller than Mother; Build deviation: fletcher’s asymmetric shoulders — draw-side denser (`lock:`); Hair / eyes: brown with early grey at temples; measuring eyes; Face deviation: squint lines from sighting arrows; nick on thumb always healing; Distinguishing marks: resin smell in clothes"
+        },
+        {
+          "label": "Personality",
+          "value": "Quiet craft pride; Practical about Fren’s future; Soft when watching Hammers"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Sights imaginary arrows even empty-handed; Quirk: checks shaft-straightness of any stick he picks up"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Fletching and artisan-household stewardship"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:frens-mother",
+      "name": "Lady Oddpil",
+      "category": "character",
+      "summary": "Fren’s mother; artisan-household firm kindness.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: mid-thirties; Height: ~162 cm; relative: adult vs Fren; shorter than Elder; Build deviation: work-strong forearms; soft midsection from real meals; Hair / eyes: brown hair pinned practical; tired warm eyes; Face deviation: flour-dust habit on left cheek (`lock:`); smile lines starting; Distinguishing marks: needle pricks on fingertips"
+        },
+        {
+          "label": "Personality",
+          "value": "Firm doorway authority with Fren; Love under chores; Festival pride watching Hammers"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Hands on hips in the doorway; Quirk: counts chores on fingers while speaking"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Household stewardship and interpersonal care"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:harven",
+      "name": "Harven",
+      "category": "character",
+      "summary": "Younger traveling magician with Kolren; booth helper; scry/drain support; city-bred unease on the road.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: late twenties; Height: ~180 cm; relative: taller than Kolren; still far under Throm; Build deviation: long-legged city frame that never quite settles into saddle comfort; Hair / eyes: dark cropped hair; quick brown eyes; Face deviation: persistent worry line on one side only (`lock:`); slightly crooked front tooth when he talks fast; Distinguishing marks: ink freckles on left middle finger"
+        },
+        {
+          "label": "Personality",
+          "value": "Skeptical listener — questions Kolren on the road; Soft check-ins — “How are you both?”; Competent under pressure once committed; City discomfort as comic tension"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Rolls sleeves twice before magic work; Quirk: glances at the road behind whenever a wagon creaks"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Scrying support and magical-booth assistance"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:jeska",
+      "name": "Jeska",
+      "category": "character",
+      "summary": "Festival spectator youth watching the bout.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: teens; Height: ~158 cm; relative: spectator crowd average; Build deviation: lean festival energy — up on toes; Hair / eyes: ribboned brown braid; bright eyes; Face deviation: freckle band; chipped front tooth from childhood (`lock:`); Distinguishing marks: festival chalk on fingers"
+        },
+        {
+          "label": "Personality",
+          "value": "Eager watcher; Gasps honestly; No deep arc"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Clutches braid when excited; Quirk: whispers bout commentary to whoever stands nearest"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Community and festival participation"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:jomar",
+      "name": "Jomar",
+      "category": "character",
+      "summary": "Street hustler / shell booth operator.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: teens; Height: ~165 cm; relative: taller than the boys; still youth; Build deviation: quick thin hustler — elbows out; Hair / eyes: slicked dark; darting eyes; Face deviation: sharp chin; one gold-ish tooth flash (`lock:` — dull brass, not fantasy bling); Distinguishing marks: fast fingers callus"
+        },
+        {
+          "label": "Personality",
+          "value": "Angry when shells challenged; Opportunist; Backs down when crowd fairness turns"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Flips a shell in one hand when idle; Quirk: smiles with only the brass-tooth side when lying"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Shell-game performance and street interaction"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:kaja",
+      "name": "Kaja",
+      "category": "character",
+      "summary": "Chaos-temple assassin sent to kill Anitra; distant Valtorn cousin; postwar pardon seeker aiming at royal rangers.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: late teens; Height: ~150 cm; relative: tiny vs Rovin; barely to Throm’s elbow; shorter than Anitra; Build deviation: compact power — short limbs, thick forearms, low center of gravity; exaggerated “small battering ram”; Hair / eyes: sandy-blonde tight bun; blue eyes (vertical catlike pupils when prayer-sight active); Face deviation: sharp asymmetric eyebrow nick over left eye (`lock:`); slightly flattened boxer’s nose bridge; thin pale scar at jaw hinge; Distinguishing marks: calloused climbing fingers"
+        },
+        {
+          "label": "Personality",
+          "value": "Patient predator stillness — waits past comfort; Calculating risk — maps exits before strikes; Compelled softness toward Rovin — blade rises, kill fails; Loyal under pain — training holds even when soul is torn"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Touches the dirk grip twice before moving; Scans rooflines, not faces, when entering a yard; Quirk: always checks a second exit before committing"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Story-world infiltration and close-combat expertise"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:kalle",
+      "name": "Kalle",
+      "category": "character",
+      "summary": "Calean Steelhammer, called Kalle; Hammers teammate of Fren, Mikkel and Sondre; stands with them for the junior tourney victory announcement.",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Field-ball teamwork"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:karl-the-broad",
+      "name": "Karl the Broad",
+      "category": "character",
+      "summary": "Jernpass (Gelders) swordsman; cold-efficient tourney opponent.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: thirties; Height: ~185 cm; relative: broader than Rovin; named for width; Build deviation: exaggerated lateral width — slab delts, short neck; Hair / eyes: pale cropped; ice-blue flat stare; Face deviation: wide jaw; thin mouth; pale scar under chin (`lock:`); Distinguishing marks: Gelders braid cord at belt"
+        },
+        {
+          "label": "Personality",
+          "value": "Disarm-follow strike coldness; Respectful in defeat; Few wasted words"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Measures distance with the tip before moving; Quirk: exhales once through nose as sole tell before attack"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Tournament swordsmanship"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:keep-hall-guard",
+      "name": "Keep hall guard",
+      "category": "character",
+      "summary": "Night patrol guard inside Gronbeck Keep who speaks with sleepless Rovin before the Kaja encounter.",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Night watch and household guard duties"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:kolren",
+      "name": "Master Kolren",
+      "category": "character",
+      "summary": "Older traveling magician; Gullvayen road; festival booth (disguised); scryer; academy-adjacent recruiter/interviewer continuity.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: late sixties; Height: ~170 cm; relative: shorter than Harven’s upright carriage; ordinary vs Throm; Build deviation: dry stick-thin with a scholar’s forward neck; Hair / eyes: sparse grey; calm muddy-hazel eyes; Face deviation: long asymmetrical earlobes; deep vertical frown scar between brows that stays even when calm (`lock:`); thin lips; Distinguishing marks: chalk/dust permanent in cuticles"
+        },
+        {
+          "label": "Personality",
+          "value": "Calm under patrol bluff — courtesy as shield; Mentoring patience — walks Fren home; Showman’s slyness in booth hat; Hard when stalling Eyryl with words"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Steeples fingers before scrying; Quirk: adjusts empty air where a hat brim would be even when bareheaded"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Traveling magical performance",
+        "Scrying, teaching and academy recruitment"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:mikkel",
+      "name": "Mikkel",
+      "category": "character",
+      "summary": "Fren’s best friend; Hammers teammate; son of the arms smith.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: about 6–7; Height: ~125 cm; relative: slightly taller/heavier than Fren; shorter than adult knees; Build deviation: chubby-round silhouette — exaggerated soft belly and cheeks vs Fren’s sticks; Hair / eyes: scraggly brown mop; dark playful eyes; Face deviation: chipmunk cheeks; gap between front teeth (`lock:`); always a smear of food or soot; Distinguishing marks: sandals that slap when he runs"
+        },
+        {
+          "label": "Personality",
+          "value": "Playful competitive teaser; Food-loving and chore-hating; Loyal fright underground — follows Fren anyway; Hit hard by Fren’s leaving"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Talks with mouth half-full when excited; Quirk: pats his belly once before a dare"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Field-ball teamwork",
+        "Smithing-household familiarity"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:mikkels-father",
+      "name": "Mikkel’s father",
+      "category": "character",
+      "summary": "Arms smith; Mikkel’s father; workshop presence.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: forties; Height: ~180 cm; relative: broad smith vs boys; Build deviation: forge-thick forearms and chest; slight permanent forward lean; Hair / eyes: soot-darkened brown; squinted eyes; Face deviation: burn freckles up left forearm/cheek (`lock:`); missing tip of left eyebrow; Distinguishing marks: permanent soot crescent under nails"
+        },
+        {
+          "label": "Personality",
+          "value": "Expects Mikkel to succeed him; Practical; Doorway presence"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Wipes hands on apron before handshake; Quirk: rings the anvil softly once when thinking"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Arms smithing"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:myrja-valtorn",
+      "name": "Lady Myrja Valtorn",
+      "category": "character",
+      "summary": "Aged ritualist who transfers soul into brass key; child memory; library apparition counsel; climax drain presence; sister to Sivra.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: ~80 (aged); child (memory); ageless spirit (apparition); Height: aged ~155 cm stooped; relative: small vs Valtorn men; spirit scale variable; Build deviation: frail ritual bird-bones; spirit form taller/thinner with family cheekbones; Hair / eyes: white thin hair aged; child dark; spirit hair like smoke-lines; Face deviation: aged — age spots clustered on left temple (`lock:`); apparition — Valtorn family brow without warmth until end; Distinguishing marks: salt-lattice fingertip stains"
+        },
+        {
+          "label": "Personality",
+          "value": "Sharp counsel even as spirit; Self-estrangement at the mirror; Sister-love at the end; Uses Fren as medium without cruelty-for-its-own-sake"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Traces salt lines in air when thinking; Quirk: checks her own hands as if expecting a stranger’s"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Ritual knowledge and artifact-related magic",
+        "Counsel and knowledge preservation"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:patrol-deputy",
+      "name": "Patrol deputy",
+      "category": "character",
+      "summary": "Mounted deputy flanking the leader at the wagon surround.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: twenties; Height: ~174 cm; relative: slightly smaller than leader; Build deviation: eager lean — always half out of the saddle posture; Hair / eyes: sandy under helm; quick eyes; Face deviation: freckled; broken-healed nose bump (`lock:`); Distinguishing marks: newer kit than leader"
+        },
+        {
+          "label": "Personality",
+          "value": "Eager to surround; Follows leader’s tone; Less patient than leader"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Circles horse a half-step while waiting; Quirk: clears throat whenever the leader pauses"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Mounted patrol assistance"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:patrol-leader",
+      "name": "Patrol leader",
+      "category": "character",
+      "summary": "Southern-kingdom mounted road patrol officer; questions Kolren’s wagon.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: thirties; Height: ~178 cm; relative: mounted authority vs travelers; Build deviation: saddle-lean torso; one shoulder higher from lance habit (`lock:`); Hair / eyes: dark under helm; sharp hazel; Face deviation: windburn cheek; thin white cut at lip corner; Distinguishing marks: patrol badge polished harder than rest of kit"
+        },
+        {
+          "label": "Personality",
+          "value": "Courteous steel — questions without insult; Procedural; Lets them go when bluff holds"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Rests wrist on pommel while talking; Quirk: always asks the same third question twice to catch lies"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Mounted patrol coordination and questioning"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:recruitment-interviewer",
+      "name": "Recruitment interviewer",
+      "category": "character",
+      "summary": "Bench interviewer for Fren’s academy answer (may equal Kolren continuity — keep distinct visual if separate).",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: sixties; Height: ~171 cm; relative: seated bench authority; Build deviation: wrinkled lean; long fingers; Hair / eyes: thin grey; patient eyes; Face deviation: deeper frown than Kolren’s scar pattern — horizontal brow folds (`lock:`); softer mouth; Distinguishing marks: ink on cuff"
+        },
+        {
+          "label": "Personality",
+          "value": "Waits for Fren’s own answer; Not cruel; Tests honesty"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Leaves silence long enough to be uncomfortable; Quirk: taps the bench twice when an answer is truly Fren’s own"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Academy recruitment and questioning; identity unresolved"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:rovin-skarvald",
+      "name": "Sir Rovin Skarvald",
+      "category": "character",
+      "summary": "Young knight; Anitra’s visitor/ally; tourney fighter; warren volunteer; survivor of torment; key-bearer after Kaja.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: early twenties; Height: ~175 cm; relative: head taller than Anitra; far shorter than Throm; adult vs Fren; Build deviation: athletic but not tall-hero — compact torso, long forearms; angular shoulders; Hair / eyes: dark brown hair; large brown eyes; Face deviation: high sharp cheekbones; slight crook in nose from old bout (`lock:`); uneven eyebrow height; Distinguishing marks: sword-callus ridge on right palm"
+        },
+        {
+          "label": "Personality",
+          "value": "Habitual readiness — sword is part of posture; Courteous under strain — manners as discipline; Quiet stubborn courage — volunteers for deadly doors; Softness after healing — tender at the parapet with Kaja"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Thumb rests on sword guard when thinking; Tilts head a few degrees when listening to Anitra; Quirk: straightens cuffs before any fight or hard talk"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Tournament swordsmanship",
+        "Leadership and story-world investigation"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:rovins-father",
+      "name": "Swordmaster Roderik Skarvald",
+      "category": "character",
+      "summary": "Master Swordsman of Vanlimar; Rovin’s father; uses his son’s appearance to advertise family standing. Throm addresses Rovin as son of Swordmaster Roderik Skarvald.",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Professional swordsmanship"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:sivra",
+      "name": "Sivra",
+      "category": "character",
+      "summary": "Myrja’s sister; Kaja’s grandmother/master; Eyryl’s creator; bone-throne chaos authority; warren final foe.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: ancient / unnatural; Height: nearly Throm’s height (~210 cm); relative: towering vs Kaja/Anitra; peers Throm; Build deviation: once-beautiful Myrja-like stretched into mottled translucent giant; Hair / eyes: sparse; eyes sink as shadow pits with a gleam; Face deviation: Myrja family resemblance warped — cheek hollows translucent (`lock:`); smile too wide at defeat; bony fingers; Distinguishing marks: mottled skin patches like stained glass bruises"
+        },
+        {
+          "label": "Personality",
+          "value": "Accusing remote authority; Ritual cruelty framed as necessity; Final faint sister-love smile; Pride in Eyryl as instrument"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Points with single skeletal finger from darkness; Quirk: tilts head exactly like young Myrja memory when surprised — wrong on that body"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Story-world ritual authority and magical knowledge"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:sondre",
+      "name": "Sondre",
+      "category": "character",
+      "summary": "Fren’s friend; Hammers teammate; nervous cave follower.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: about 6–7; Height: ~120 cm; relative: shortest with Fren; thinner than Mikkel; Build deviation: skinny-nervous hunched — shoulders up by default, chin tucked; compact worry-posture unlike Fren's loose joints; Hair / eyes: lighter sandy crop; wide pale eyes; Face deviation: prominent ears; perpetual worried brow crease (`lock:`); Distinguishing marks: scab on one elbow from field falls"
+        },
+        {
+          "label": "Personality",
+          "value": "Nervous loyalty; Mocked for fear but shows up; Field-ball try-hard; Soft at cliff farewell"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Holds his own elbows when scared; Quirk: asks “are we allowed?” before every bad idea"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Field-ball teamwork",
+        "Peer exploration"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:temple-patriarch",
+      "name": "Temple patriarch",
+      "category": "character",
+      "summary": "High Lys clerical authority; council seat receiving scry.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: seventies; Height: ~168 cm stooped; relative: smaller than Throm; seated power; Build deviation: thin-necked authority — robes wider than body; Hair / eyes: white sparse ring; pale judging eyes; Face deviation: liver spot cluster on brow (`lock:`); downturned mouth resting face; Distinguishing marks: ring grooves on fingers from heavy seals"
+        },
+        {
+          "label": "Personality",
+          "value": "Formal council gravity; Listens before pronouncing; Suspicious of chaos reports"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Steeples under chin when receiving scry; Quirk: turns his seal ring one full turn before speaking"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Clerical leadership and ritual oversight"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:torgeir-throm",
+      "name": "Brother Torgeir Throm",
+      "category": "character",
+      "summary": "Lys paladin giant; Eye pilgrim; cleanser of Andrik; warren assault lead; healer of survivors.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: mid-thirties; Height: ~213 cm (7 ft); relative: head taller kneeling than most standing; dwarfs Rovin and doors; Build deviation: weather-worn giant — broad slab torso, knuckles like river stones; never elegant; Hair / eyes: blond, sun-bleached; pale steady eyes; Face deviation: deep crow’s feet from squinting sun; broken-healed left brow ridge (`lock:`); beard patchy at chin scar; Distinguishing marks: sun-dark neck vs pale under armor"
+        },
+        {
+          "label": "Personality",
+          "value": "Patient faith — waits without fidget; Humble giant — waves off pomp; Protective of the small — kneels to speak to children/penitents; Decisive in violence when prayer ends"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Rests mace head on the ground like a staff when listening; Quirk: always removes or loosens a gauntlet before a blessing touch"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Paladin ritual knowledge",
+        "Healing and crisis leadership"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "folk:valtorn",
+      "name": "Sir Valtorn",
+      "category": "character",
+      "summary": "Local lord of Gronbeck; Anitra’s father; host to Rovin/Throm; siege commander; seals Kaja’s pardon petition.",
+      "details": [
+        {
+          "label": "Appearance treatment",
+          "value": "Age band: early fifties; Height: ~178 cm; relative: slightly taller than Rovin; far shorter than Throm; Build deviation: greying frontier thickness — solid middle, not court lean; Hair / eyes: salt-and-pepper short hair and trimmed beard; grey-green eyes; Face deviation: deep nasolabial folds; notch in left ear from old ride accident (`lock:`); smile reaches one eye more; Distinguishing marks: ink stain habit on right forefinger"
+        },
+        {
+          "label": "Personality",
+          "value": "Competent host — humor to disarm Anitra; Practical commander — roof orders without speechifying; Political mercy — petitions pardon when kin-truth lands; Soft father under dry wit"
+        },
+        {
+          "label": "Mannerisms",
+          "value": "Taps petition ring twice before sealing; Quirk: laughs once through his nose before serious concessions"
+        }
+      ],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Estate governance and court hospitality",
+        "Leadership"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "little-robots:onemuri",
+      "name": "Onemuri",
+      "category": "character",
+      "summary": "Richard’s collaborator in the pilot’s secret project.",
+      "details": [],
+      "projects": [
+        {
+          "name": "rl337.github.io",
+          "role": "Source character treatment",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Secret-project collaboration; technical specialty not established"
+      ],
+      "public_sources": [
+        {
+          "label": "rl337.github.io · docs/_posts/2011-11-03-hello-sena-the-script.md",
+          "url": "https://github.com/rl337/rl337.github.io/blob/main/docs/_posts/2011-11-03-hello-sena-the-script.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "little-robots:richard-character",
+      "name": "Richard",
+      "category": "character",
+      "summary": "Fictional creator character in Hello Seña; distinct from the real author.",
+      "details": [],
+      "projects": [
+        {
+          "name": "rl337.github.io",
+          "role": "Source character treatment",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Robot assembly and project collaboration"
+      ],
+      "public_sources": [
+        {
+          "label": "rl337.github.io · docs/_posts/2011-11-03-hello-sena-the-script.md",
+          "url": "https://github.com/rl337/rl337.github.io/blob/main/docs/_posts/2011-11-03-hello-sena-the-script.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "little-robots:sena",
+      "name": "Seña",
+      "category": "character",
+      "summary": "Rounded, expressive little robot with cyclopean articulated eye; pilot protagonist.",
+      "details": [],
+      "projects": [
+        {
+          "name": "rl337.github.io",
+          "role": "Source character treatment",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Articulated eye/leg expressive movement",
+        "Robot locomotion; not a human skill"
+      ],
+      "public_sources": [
+        {
+          "label": "rl337.github.io · docs/_posts/2011-07-26-just-give-me-a-sena.md",
+          "url": "https://github.com/rl337/rl337.github.io/blob/main/docs/_posts/2011-07-26-just-give-me-a-sena.md"
+        },
+        {
+          "label": "rl337.github.io · docs/_posts/2011-11-03-hello-sena-the-script.md",
+          "url": "https://github.com/rl337/rl337.github.io/blob/main/docs/_posts/2011-11-03-hello-sena-the-script.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "n14e:eridani",
+      "name": "Eridani Callisto Adastra Smith Morgan",
+      "category": "character",
+      "summary": "ordinary panelist from roughly fifty years in the future",
+      "details": [],
+      "projects": [
+        {
+          "name": "neostudio",
+          "role": "ordinary panelist from roughly fifty years in the future",
+          "source_visibility": "private"
+        },
+        {
+          "name": "shadowmaster",
+          "role": "Future audience and preservation",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Future-context observations with bounded reliability",
+        "Broadcast discussion"
+      ],
+      "public_sources": [
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "n14e:jill",
+      "name": "Jill McCormick",
+      "category": "character",
+      "summary": "Midwestern journalist and N14E anchor; evidence-driven moderator.",
+      "details": [
+        {
+          "label": "age",
+          "value": "Mid-thirties"
+        },
+        {
+          "label": "upbringing",
+          "value": "Lincoln-raised journalist; production metadata establishes Lincoln upbringing."
+        },
+        {
+          "label": "occupation",
+          "value": "Journalist/news anchor for N14E"
+        },
+        {
+          "label": "personality",
+          "value": "Warm, observant, professionally confident."
+        },
+        {
+          "label": "interests",
+          "value": "Athletic training; see training profile."
+        }
+      ],
+      "projects": [
+        {
+          "name": "neostudio",
+          "role": "Midwestern journalist and N14E anchor; evidence-driven moderator.",
+          "source_visibility": "private"
+        },
+        {
+          "name": "shadowmaster",
+          "role": "Script editor and fact-checker",
+          "source_visibility": "public"
+        },
+        {
+          "name": "submediant",
+          "role": "Presentation reviewer",
+          "source_visibility": "public"
+        },
+        {
+          "name": "biscuitbox",
+          "role": "News and presentation creator/reviewer",
+          "source_visibility": "public"
+        },
+        {
+          "name": "unchartable",
+          "role": "Presentation reviewer",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Broadcast journalism and interview moderation",
+        "Source verification and contextual reporting",
+        "Warm, composed on-camera communication"
+      ],
+      "public_sources": [
+        {
+          "label": "submediant · docs/personas.md",
+          "url": "https://github.com/rl337/submediant/blob/main/docs/personas.md"
+        },
+        {
+          "label": "unchartable · docs/stories/personas.md",
+          "url": "https://github.com/rl337/unchartable/blob/master/docs/stories/personas.md"
+        },
+        {
+          "label": "biscuitbox · docs/personas.md",
+          "url": "https://github.com/rl337/biscuitbox/blob/main/docs/personas.md"
+        },
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "n14e:jonah",
+      "name": "Jonah Johnson",
+      "category": "character",
+      "summary": "nineteenth-century remote panelist",
+      "details": [],
+      "projects": [
+        {
+          "name": "neostudio",
+          "role": "nineteenth-century remote panelist",
+          "source_visibility": "private"
+        },
+        {
+          "name": "shadowmaster",
+          "role": "Period consultant (19th-century river life)",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Nineteenth-century lived knowledge",
+        "Historical comparison through modern broadcast exposure"
+      ],
+      "public_sources": [
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "n14e:ned",
+      "name": "Ned",
+      "category": "character",
+      "summary": "creator / normally absent fifth panelist",
+      "details": [],
+      "projects": [
+        {
+          "name": "neostudio",
+          "role": "creator / normally absent fifth panelist",
+          "source_visibility": "private"
+        },
+        {
+          "name": "shadowmaster",
+          "role": "Creator's commentary (empty chair)",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [],
+      "public_sources": [
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "n14e:preek",
+      "name": "Preek",
+      "category": "character",
+      "summary": "broadcast-observer panelist",
+      "details": [],
+      "projects": [
+        {
+          "name": "neostudio",
+          "role": "broadcast-observer panelist",
+          "source_visibility": "private"
+        },
+        {
+          "name": "shadowmaster",
+          "role": "Test audience (literal reader)",
+          "source_visibility": "public"
+        },
+        {
+          "name": "unchartable",
+          "role": "Literal reader",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Broadcast-record interpretation",
+        "Literal comparison of human behavior without lived-human intuition"
+      ],
+      "public_sources": [
+        {
+          "label": "unchartable · docs/stories/personas.md",
+          "url": "https://github.com/rl337/unchartable/blob/master/docs/stories/personas.md"
+        },
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "pale-blue-dot:robin",
+      "name": "Robin",
+      "category": "character",
+      "summary": "Player protagonist waking aboard the derelict pod",
+      "details": [],
+      "projects": [
+        {
+          "name": "pale-blue-dot",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Resourcefulness and exploratory ship repair"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "pale-blue-dot:typo",
+      "name": "Typo",
+      "category": "character",
+      "summary": "Named machine companion and dialogue character",
+      "details": [],
+      "projects": [
+        {
+          "name": "pale-blue-dot",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Machine assistance with ship systems"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "shared:alice",
+      "name": "Alice",
+      "category": "design_persona",
+      "summary": "Wiggle Token collector/investor; adapted to everyday listener and first-time user.",
+      "details": [],
+      "projects": [
+        {
+          "name": "shadowmaster",
+          "role": "Audience member",
+          "source_visibility": "public"
+        },
+        {
+          "name": "wiggle-dash-token",
+          "role": "Collector/investor",
+          "source_visibility": "private"
+        },
+        {
+          "name": "submediant",
+          "role": "Everyday listener",
+          "source_visibility": "public"
+        },
+        {
+          "name": "biscuitbox",
+          "role": "Everyday first-time user",
+          "source_visibility": "public"
+        },
+        {
+          "name": "unchartable",
+          "role": "Audience reader",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Everyday media and audience literacy"
+      ],
+      "public_sources": [
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        },
+        {
+          "label": "submediant · docs/personas.md",
+          "url": "https://github.com/rl337/submediant/blob/main/docs/personas.md"
+        },
+        {
+          "label": "unchartable · docs/stories/personas.md",
+          "url": "https://github.com/rl337/unchartable/blob/master/docs/stories/personas.md"
+        },
+        {
+          "label": "biscuitbox · docs/personas.md",
+          "url": "https://github.com/rl337/biscuitbox/blob/main/docs/personas.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "shared:bob",
+      "name": "Bob",
+      "category": "design_persona",
+      "summary": "Curious listener, remixer and learner.",
+      "details": [],
+      "projects": [
+        {
+          "name": "shadowmaster",
+          "role": "Remixer",
+          "source_visibility": "public"
+        },
+        {
+          "name": "wiggle-dash-token",
+          "role": "Listener/remixer",
+          "source_visibility": "private"
+        },
+        {
+          "name": "submediant",
+          "role": "Listener and remixer",
+          "source_visibility": "public"
+        },
+        {
+          "name": "biscuitbox",
+          "role": "Curious learner and remixer",
+          "source_visibility": "public"
+        },
+        {
+          "name": "unchartable",
+          "role": "Curious learner/remixer",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Remixing and source-attribution awareness",
+        "Curiosity-driven learning"
+      ],
+      "public_sources": [
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        },
+        {
+          "label": "submediant · docs/personas.md",
+          "url": "https://github.com/rl337/submediant/blob/main/docs/personas.md"
+        },
+        {
+          "label": "unchartable · docs/stories/personas.md",
+          "url": "https://github.com/rl337/unchartable/blob/master/docs/stories/personas.md"
+        },
+        {
+          "label": "biscuitbox · docs/personas.md",
+          "url": "https://github.com/rl337/biscuitbox/blob/main/docs/personas.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "shared:fangore",
+      "name": "Fangore",
+      "category": "design_persona",
+      "summary": "Integration/application developer concerned with durable workflows and contracts.",
+      "details": [
+        {
+          "label": "Species",
+          "value": "dragon"
+        },
+        {
+          "label": "Forms",
+          "value": "human and dragon"
+        }
+      ],
+      "projects": [
+        {
+          "name": "shadowmaster",
+          "role": "Integration developer",
+          "source_visibility": "public"
+        },
+        {
+          "name": "mechaharness",
+          "role": "application developer",
+          "source_visibility": "public"
+        },
+        {
+          "name": "submediant",
+          "role": "Integration developer",
+          "source_visibility": "public"
+        },
+        {
+          "name": "biscuitbox",
+          "role": "Biscuit and integration developer",
+          "source_visibility": "public"
+        },
+        {
+          "name": "unchartable",
+          "role": "Integration developer",
+          "source_visibility": "public"
+        },
+        {
+          "name": "waxworks",
+          "role": "Library and tool-integration developer",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Integration and application development"
+      ],
+      "public_sources": [
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        },
+        {
+          "label": "submediant · docs/personas.md",
+          "url": "https://github.com/rl337/submediant/blob/main/docs/personas.md"
+        },
+        {
+          "label": "unchartable · docs/stories/personas.md",
+          "url": "https://github.com/rl337/unchartable/blob/master/docs/stories/personas.md"
+        },
+        {
+          "label": "biscuitbox · docs/personas.md",
+          "url": "https://github.com/rl337/biscuitbox/blob/main/docs/personas.md"
+        },
+        {
+          "label": "mechaharness · tests/fixtures/models/personas.json",
+          "url": "https://github.com/rl337/mechaharness/blob/main/tests/fixtures/models/personas.json"
+        },
+        {
+          "label": "waxworks · docs/personas.md",
+          "url": "https://github.com/rl337/waxworks/blob/main/docs/personas.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "shared:nubble",
+      "name": "Nubble",
+      "category": "design_persona",
+      "summary": "Operations/DevOps; cost, reliability, measurement and CI.",
+      "details": [
+        {
+          "label": "Species",
+          "value": "dragon"
+        },
+        {
+          "label": "Forms",
+          "value": "human and dragon"
+        }
+      ],
+      "projects": [
+        {
+          "name": "shadowmaster",
+          "role": "Operations",
+          "source_visibility": "public"
+        },
+        {
+          "name": "mechaharness",
+          "role": "operations / DevOps",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "DevOps and production reliability"
+      ],
+      "public_sources": [
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        },
+        {
+          "label": "mechaharness · tests/fixtures/models/personas.json",
+          "url": "https://github.com/rl337/mechaharness/blob/main/tests/fixtures/models/personas.json"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "shared:taloneth",
+      "name": "Taloneth",
+      "category": "design_persona",
+      "summary": "ML engineer and model evaluator; experimental rigor and qualification.",
+      "details": [
+        {
+          "label": "Species",
+          "value": "dragon"
+        },
+        {
+          "label": "Forms",
+          "value": "human and dragon"
+        }
+      ],
+      "projects": [
+        {
+          "name": "shadowmaster",
+          "role": "Render evaluator",
+          "source_visibility": "public"
+        },
+        {
+          "name": "mechaharness",
+          "role": "ML engineer",
+          "source_visibility": "public"
+        },
+        {
+          "name": "submediant",
+          "role": "Instrument model evaluator",
+          "source_visibility": "public"
+        },
+        {
+          "name": "biscuitbox",
+          "role": "Model evaluator",
+          "source_visibility": "public"
+        },
+        {
+          "name": "unchartable",
+          "role": "Evaluator",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "ML evaluation and qualification"
+      ],
+      "public_sources": [
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        },
+        {
+          "label": "submediant · docs/personas.md",
+          "url": "https://github.com/rl337/submediant/blob/main/docs/personas.md"
+        },
+        {
+          "label": "unchartable · docs/stories/personas.md",
+          "url": "https://github.com/rl337/unchartable/blob/master/docs/stories/personas.md"
+        },
+        {
+          "label": "biscuitbox · docs/personas.md",
+          "url": "https://github.com/rl337/biscuitbox/blob/main/docs/personas.md"
+        },
+        {
+          "label": "mechaharness · tests/fixtures/models/personas.json",
+          "url": "https://github.com/rl337/mechaharness/blob/main/tests/fixtures/models/personas.json"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "shared:wayne-chung",
+      "name": "Wayne Chung",
+      "category": "character",
+      "summary": "Fictional AI and agentic-engineering lecturer; casual webcam educator.",
+      "details": [
+        {
+          "label": "age",
+          "value": "24"
+        },
+        {
+          "label": "birthplace",
+          "value": "Kirkland, Washington"
+        },
+        {
+          "label": "upbringing",
+          "value": "Born and raised in Kirkland, Washington."
+        },
+        {
+          "label": "current location",
+          "value": "UC Berkeley graduate-student context; exact home/residence not specified."
+        },
+        {
+          "label": "occupation",
+          "value": "Second-year computer-science PhD student researching foundation models and training/inference efficiency; introductory AI lecturer."
+        },
+        {
+          "label": "education",
+          "value": "BS and MS in computer science, University of Washington; PhD studies at UC Berkeley."
+        },
+        {
+          "label": "family",
+          "value": "Grandparents from Hong Kong; parents speak Cantonese. Possible Taishanese roots are explicitly unverified."
+        },
+        {
+          "label": "relationships",
+          "value": "Fictional recreational volleyball friend group includes Cantonese-speaking Asian Americans."
+        },
+        {
+          "label": "languages",
+          "value": "Primarily American English; recognizes some family Cantonese but is not fluent."
+        },
+        {
+          "label": "cultural background",
+          "value": "Chinese American; ethnicity must not be used to infer accent or temperament."
+        },
+        {
+          "label": "personality",
+          "value": "Driven, curious, competitive, dry, sometimes impatient; unexpectedly helpful when explaining fundamentals."
+        },
+        {
+          "label": "motivations",
+          "value": "Wants to architect/train foundation models; wants students to learn despite preferring research."
+        },
+        {
+          "label": "interests",
+          "value": "Foundation models, efficient training/inference, recreational volleyball."
+        }
+      ],
+      "projects": [
+        {
+          "name": "neostudio",
+          "role": "Fictional AI and agentic-engineering lecturer; casual webcam educator.",
+          "source_visibility": "private"
+        },
+        {
+          "name": "socials",
+          "role": "Lecturer for introductory local AI series",
+          "source_visibility": "private"
+        },
+        {
+          "name": "shadowmaster",
+          "role": "Educator (making-of)",
+          "source_visibility": "public"
+        },
+        {
+          "name": "biscuitbox",
+          "role": "Technical educator and power user",
+          "source_visibility": "public"
+        },
+        {
+          "name": "unchartable",
+          "role": "Technical educator",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Computer-science teaching",
+        "Foundation-model research and training/inference efficiency"
+      ],
+      "public_sources": [
+        {
+          "label": "unchartable · docs/stories/personas.md",
+          "url": "https://github.com/rl337/unchartable/blob/master/docs/stories/personas.md"
+        },
+        {
+          "label": "biscuitbox · docs/personas.md",
+          "url": "https://github.com/rl337/biscuitbox/blob/main/docs/personas.md"
+        },
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "shared:wiggle-mouse",
+      "name": "Wiggle Mouse",
+      "category": "design_persona",
+      "summary": "Original creator; creative intent, reproducibility, attribution and reuse.",
+      "details": [],
+      "projects": [
+        {
+          "name": "shadowmaster",
+          "role": "Composer and music director",
+          "source_visibility": "public"
+        },
+        {
+          "name": "wiggle-dash-token",
+          "role": "Producer/original creator",
+          "source_visibility": "private"
+        },
+        {
+          "name": "submediant",
+          "role": "Producer and original creator",
+          "source_visibility": "public"
+        },
+        {
+          "name": "biscuitbox",
+          "role": "Original multimedia creator",
+          "source_visibility": "public"
+        },
+        {
+          "name": "unchartable",
+          "role": "Equipment-diagram author",
+          "source_visibility": "public"
+        },
+        {
+          "name": "waxworks",
+          "role": "Creative director and original asset author",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Original production, composition and creative direction",
+        "Attribution and reusable asset stewardship"
+      ],
+      "public_sources": [
+        {
+          "label": "shadowmaster · stories/personas.json",
+          "url": "https://github.com/rl337/shadowmaster/blob/main/stories/personas.json"
+        },
+        {
+          "label": "submediant · docs/personas.md",
+          "url": "https://github.com/rl337/submediant/blob/main/docs/personas.md"
+        },
+        {
+          "label": "unchartable · docs/stories/personas.md",
+          "url": "https://github.com/rl337/unchartable/blob/master/docs/stories/personas.md"
+        },
+        {
+          "label": "biscuitbox · docs/personas.md",
+          "url": "https://github.com/rl337/biscuitbox/blob/main/docs/personas.md"
+        },
+        {
+          "label": "waxworks · docs/personas.md",
+          "url": "https://github.com/rl337/waxworks/blob/main/docs/personas.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:carter-goodridge",
+      "name": "Carter Goodridge",
+      "category": "design_persona",
+      "summary": "Lead character concept",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Lead character concept",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Character concept development"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:dace-tsutsuma",
+      "name": "Dace Tsutsuma",
+      "category": "design_persona",
+      "summary": "Lookdev / palette / lighting mood",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Lookdev / palette / lighting mood",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        },
+        {
+          "name": "waxworks",
+          "role": "Look-development artist",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Look development, lighting and palette"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        },
+        {
+          "label": "waxworks · docs/personas.md",
+          "url": "https://github.com/rl337/waxworks/blob/main/docs/personas.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:frances-walden",
+      "name": "Frances Walden",
+      "category": "design_persona",
+      "summary": "Narrative analysis + noncanonical studies",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Narrative analysis + noncanonical studies",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Narrative analysis and noncanonical research"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:harlan-jessop",
+      "name": "Harlan Jessop",
+      "category": "design_persona",
+      "summary": "Environment / setting locks",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Environment / setting locks",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        },
+        {
+          "name": "waxworks",
+          "role": "Asset modeller and environment author",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Environment design and setting geometry"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        },
+        {
+          "label": "waxworks · docs/personas.md",
+          "url": "https://github.com/rl337/waxworks/blob/main/docs/personas.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:jules-mayhew",
+      "name": "Jules Mayhew",
+      "category": "design_persona",
+      "summary": "MechaHarness `GraphTemplate` registration, folk-runs execution resume, model-adapter wiring",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "MechaHarness `GraphTemplate` registration, folk-runs execution resume, model-adapter wiring",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Graph registration and execution orchestration"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:karin-bergeron",
+      "name": "Karin Bergeron",
+      "category": "design_persona",
+      "summary": "Comic Director — issue milestone",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Comic Director — issue milestone",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Comic direction and editorial architecture"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:mina-ashton",
+      "name": "Mina Ashton",
+      "category": "design_persona",
+      "summary": "Artifact/CAS registrar, bridge ingest, bible PDF assembly",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Artifact/CAS registrar, bridge ingest, bible PDF assembly",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        },
+        {
+          "name": "waxworks",
+          "role": "Asset librarian and provenance steward",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Asset registration and provenance stewardship"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        },
+        {
+          "label": "waxworks · docs/personas.md",
+          "url": "https://github.com/rl337/waxworks/blob/main/docs/personas.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:peter-docteur",
+      "name": "Peter Docteur",
+      "category": "design_persona",
+      "summary": "Animation Director",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Animation Director",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        },
+        {
+          "name": "waxworks",
+          "role": "Animation director and motion reviewer",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Animation direction and motion review"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        },
+        {
+          "label": "waxworks · docs/personas.md",
+          "url": "https://github.com/rl337/waxworks/blob/main/docs/personas.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:quinn-avery",
+      "name": "Quinn Avery",
+      "category": "design_persona",
+      "summary": "Independent creative QA on RDG decisions — never the deciding principal",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Independent creative QA on RDG decisions — never the deciding principal",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        },
+        {
+          "name": "waxworks",
+          "role": "Independent visual and acceptance reviewer",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Independent creative QA"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        },
+        {
+          "label": "waxworks · docs/personas.md",
+          "url": "https://github.com/rl337/waxworks/blob/main/docs/personas.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:rafe-eggleston",
+      "name": "Rafe Eggleston",
+      "category": "design_persona",
+      "summary": "Visual Development Director — bible milestone",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Visual Development Director — bible milestone",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Visual-development direction and bible publication"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:scot-allin",
+      "name": "Scot Allin",
+      "category": "design_persona",
+      "summary": "Issue continuity / layout gates",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Issue continuity / layout gates",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Issue continuity and layout review"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "studio:stephen-mayhew",
+      "name": "Stephen Mayhew",
+      "category": "design_persona",
+      "summary": "Knowledge/CAS/authz steward",
+      "details": [],
+      "projects": [
+        {
+          "name": "finder-of-lost-keys",
+          "role": "Knowledge/CAS/authz steward",
+          "source_visibility": "private"
+        },
+        {
+          "name": "curioshelf",
+          "role": "CMS principal / studio role adapter",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Platform knowledge, access-control and CAS stewardship"
+      ],
+      "public_sources": [
+        {
+          "label": "curioshelf · curioshelf/cms/harness.py",
+          "url": "https://github.com/rl337/curioshelf/blob/main/curioshelf/cms/harness.py"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "thora:avela",
+      "name": "Avela",
+      "category": "character",
+      "summary": "Grey architect and viewpoint character",
+      "details": [
+        {
+          "label": "Established story treatment",
+          "value": "Grey architect and viewpoint character"
+        }
+      ],
+      "projects": [
+        {
+          "name": "thora",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Architecture and city planning",
+        "Civil engineering problem-solving",
+        "Mentoring and responsibility-based leadership"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "thora:baern",
+      "name": "Baern",
+      "category": "character",
+      "summary": "Elder steward, mentor and foster father",
+      "details": [
+        {
+          "label": "Established story treatment",
+          "value": "Elder steward, mentor and foster father"
+        }
+      ],
+      "projects": [
+        {
+          "name": "thora",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Stewardship and governance",
+        "Mentoring, political judgment and delegation"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "thora:captain-geoffrey-fain",
+      "name": "Captain Geoffrey Fain",
+      "category": "character",
+      "summary": "Retired commander and quartermaster",
+      "details": [
+        {
+          "label": "Established story treatment",
+          "value": "Retired commander and quartermaster"
+        }
+      ],
+      "projects": [
+        {
+          "name": "thora",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Quartermaster logistics and former military leadership"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "thora:haldrin",
+      "name": "Haldrin",
+      "category": "character",
+      "summary": "Crown apprentice",
+      "details": [
+        {
+          "label": "Established story treatment",
+          "value": "Crown apprentice"
+        }
+      ],
+      "projects": [
+        {
+          "name": "thora",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Apprentice building and architectural support"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "thora:neryll",
+      "name": "Neryll",
+      "category": "character",
+      "summary": "Farming-guild representative",
+      "details": [
+        {
+          "label": "Established story treatment",
+          "value": "Farming-guild representative"
+        }
+      ],
+      "projects": [
+        {
+          "name": "thora",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Farming-guild representation and negotiation"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "thora:orlena",
+      "name": "Orlena",
+      "category": "character",
+      "summary": "Mountain forewoman and procurer",
+      "details": [
+        {
+          "label": "Established story treatment",
+          "value": "Mountain forewoman and procurer"
+        }
+      ],
+      "projects": [
+        {
+          "name": "thora",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Foremanship, procurement and practical resource management"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "thora:sevren",
+      "name": "Sevren",
+      "category": "character",
+      "summary": "Southern rival and expansion antagonist",
+      "details": [
+        {
+          "label": "Established story treatment",
+          "value": "Southern rival and expansion antagonist"
+        }
+      ],
+      "projects": [
+        {
+          "name": "thora",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Expansion planning and political rivalry"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "thora:thora",
+      "name": "Thora",
+      "category": "character",
+      "summary": "Princess and regional governor",
+      "details": [
+        {
+          "label": "Established story treatment",
+          "value": "Princess and regional governor"
+        }
+      ],
+      "projects": [
+        {
+          "name": "thora",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Frontier governance, negotiation and practical delegation",
+        "Cross-cultural cooperation and iterative problem-solving"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "thora:ulrich",
+      "name": "Ulrich",
+      "category": "character",
+      "summary": "Thora’s brother; northern frontier governor.",
+      "details": [
+        {
+          "label": "Established story treatment",
+          "value": "Thora’s brother; northern frontier governor."
+        }
+      ],
+      "projects": [
+        {
+          "name": "thora",
+          "role": "Source character treatment",
+          "source_visibility": "private"
+        }
+      ],
+      "skills": [
+        "Northern regional governance"
+      ],
+      "public_sources": [],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    },
+    {
+      "id": "weirdo:weirdo",
+      "name": "The Weirdo",
+      "category": "character",
+      "summary": "Over-imaginative child with a toy helmet; original game concept.",
+      "details": [],
+      "projects": [
+        {
+          "name": "rl337.github.io",
+          "role": "Source character treatment",
+          "source_visibility": "public"
+        }
+      ],
+      "skills": [
+        "Imaginative play and storytelling; not adult professional skill"
+      ],
+      "public_sources": [
+        {
+          "label": "rl337.github.io · docs/_posts/2012-05-31-the-weirdo.md",
+          "url": "https://github.com/rl337/rl337.github.io/blob/main/docs/_posts/2012-05-31-the-weirdo.md"
+        },
+        {
+          "label": "rl337.github.io · docs/_posts/2012-06-05-weirdo-mythology.md",
+          "url": "https://github.com/rl337/rl337.github.io/blob/main/docs/_posts/2012-06-05-weirdo-mythology.md"
+        }
+      ],
+      "media": [],
+      "musical_casting": null,
+      "review": "approved"
+    }
+  ],
+  "publication_note": "Individual profiles and summarized project roles. Reference media and musical casting proposals are not included until reviewed.",
+  "status": "approved"
+}
